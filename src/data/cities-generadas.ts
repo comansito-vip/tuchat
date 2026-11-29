@@ -51210,5 +51210,245 @@ export const CITIES_GENERADAS: Place[] = [
     "intro": "Enriquillo, municipio de Barahona con 12.523 habitantes, obtuvo la categoría de comuna el 1 de abril 1884 y conserva su historia ligada al cacique homónimo.",
     "aboutTitle": "Historia y demografía de Enriquillo, Barahona",
     "about": "Enriquillo es un municipio de la República Dominicana situado en la provincia de Barahona. Según el censo de 2022 cuenta 12.523 habitantes, 6.483 hombres y 6.040 mujeres, y el 59,80 % de la población vive en la zona urbana, alrededor de 7.489 personas. El municipio lleva el nombre del cacique Enriquillo y su origen se remonta al siglo XVII, cuando la zona estuvo habitada por negros cimarrones cerca del lago Enriquillo, parte del antiguo cacicazgo de Jaragua. En la segunda década del siglo XVIII se fundó la ranchería de Petit Trou, cuyo nombre en criollo significa “pequeño hoyo”, en las proximidades del río Sito, motivada por la necesidad de acceso al agua.\n\nEn 1845 la comunidad pasó a ser un puesto militar dependiente de Neiba y en 1881 se convirtió en sección mediante la Ley n.º 355. El 1 de abril 1884 fue elevada a puesto cantonal por el Decreto n.º 1959 y, ese mismo día, al estatus de común mediante el Decreto n.º 2205. Durante la Guerra de la Restauración los habitantes de Petit Trou apoyaron al Gobierno Restaurador bajo el mando del coronel Ángel Félix. Hasta mediados del siglo XX el municipio incluía territorios hasta la frontera con Haití, pero en diciembre de 1957 la creación de la provincia de Pedernales redujo su extensión."
+  },
+  {
+    "slug": "moho",
+    "name": "Moho",
+    "kind": "ciudad",
+    "icon": "💬",
+    "users": 112,
+    "votes": 184,
+    "activity": "Baja",
+    "parentName": "Perú",
+    "parentSlug": "peru",
+    "provincia": "Departamento de Puno",
+    "regionSlug": "departamento-de-puno",
+    "channels": [
+      "peru",
+      "latinoamerica",
+      "chatzona"
+    ],
+    "related": [
+      "juliaca",
+      "puno",
+      "peru",
+      "amistad",
+      "amor"
+    ],
+    "intro": "Moho, distrito sede de la provincia en Puno, Perú, está entre el lago Titicaca y la frontera boliviana; en 2000 su población estimada era de 20.489 habitantes.",
+    "aboutTitle": "Moho: entre el lago Titicaca y la frontera boliviana",
+    "about": "Moho es el distrito sede de la provincia homónima en el departamento de Puno, en el sudeste del Perú, y forma parte de los cuatro distritos que la integran bajo la administración del Gobierno regional de Puno. Geográficamente se encuentra en la zona central del distrito, entre la ribera del lago Titicaca y la frontera con Bolivia. Limita al norte con la provincia de Huancané y con los distritos de Vilque Chico y Rosaspata, al sur con Conina y Tilali, al este con Bolivia y al oeste con el lago Titicaca. Según la estimación del año 2000, la población del distrito era de 20.489 habitantes. El distrito fue creado en los primeros años de la República como parte de la provincia de Huancané y, tras la creación de la provincia de Moho en 1989, quedó incorporado a la nueva jurisdicción. En el plano eclesiástico pertenece a la Prelatura de Juli, dentro de la arquidiócesis de Arequipa. La festividad es la celebración del Señor de la Exaltación durante la Cruz de Mayo."
+  },
+  {
+    "slug": "san-carlos-yautepec",
+    "name": "San Carlos Yautepec",
+    "kind": "ciudad",
+    "icon": "💬",
+    "users": 92,
+    "votes": 150,
+    "activity": "Baja",
+    "parentName": "México",
+    "parentSlug": "mexico",
+    "provincia": "Estado de Oaxaca",
+    "regionSlug": "estado-de-oaxaca",
+    "channels": [
+      "mexico",
+      "latinoamerica",
+      "chatzona"
+    ],
+    "related": [
+      "oaxaca",
+      "mexico",
+      "amistad",
+      "amor"
+    ],
+    "intro": "San Carlos Yautepec, municipio oaxaqueño de 11.813 habitantes, abarca 2.312,426 km² en la Sierra Sur y forma parte del distrito de Yautepec.",
+    "aboutTitle": "Extensión y ubicación de San Carlos Yautepec en la Sierra Sur",
+    "about": "San Carlos Yautepec es uno de los 570 municipios que conforman el estado mexicano de Oaxaca y pertenece al Distrito de Yautepec. Se encuentra ubicado en la región Sierra Sur y tiene una extensión territorial de 2312.426 kilómetros cuadrados, que equivalen al 2.46% de la extensión de Oaxaca, siendo uno de los municipios territorialmente más extensos. Sus coordenadas geográficas extremas son 15°55′ - 16°55′ de latitud norte y 95°35′ - 96°20′ de longitud oeste, y la altitud varía entre un máximo de 3 600 metros y un mínimo de 0 metros sobre el nivel del mar. Según el Conteo de Población y Vivienda de 2010, la población del municipio era de 11 813 habitantes, con 5 902 hombres y 5 911 mujeres, y una densidad de 5.11 personas por kilómetro cuadrado. Limita, en sentido de las manecillas del reloj, con numerosos municipios como San Miguel Quetzaltepec, San Lucas Camotlán, Santiago Ixcuintepec, Nejapa de Madero, Magdalena Tequisistlán, San Bartolo Yautepec, Santa María Ecatepec, entre otros, lo que refleja su posición estratégica dentro de la Sierra Sur."
+  },
+  {
+    "slug": "caimito",
+    "name": "Caimito",
+    "kind": "ciudad",
+    "icon": "💬",
+    "users": 105,
+    "votes": 170,
+    "activity": "Baja",
+    "parentName": "Colombia",
+    "parentSlug": "colombia",
+    "provincia": "Sucre",
+    "regionSlug": "sucre",
+    "channels": [
+      "colombia",
+      "latinoamerica",
+      "chatzona"
+    ],
+    "related": [
+      "san-marcos",
+      "sahagun",
+      "chinu",
+      "sampues",
+      "ayapel",
+      "sucre",
+      "colombia",
+      "amistad",
+      "amor"
+    ],
+    "intro": "Caimito, municipio de Sucre con temperatura promedio de 28 °C, fue fundado el 24 de junio de 1607 y mantiene su tradición ganadera en San Jorge.",
+    "aboutTitle": "San Juan Bautista de Caimito y su tradición ganadera",
+    "about": "Caimito es un municipio colombiano del departamento de Sucre, ubicado en la subregión de San Jorge, al norte del país. La temperatura promedio es de 28 °C. Fue fundado por don Andrés y doña Cruz Molina, procedentes de Castilla La Vieja, que llegaron de Cartagena de Indias por la vía de Tolú, existente ya en 1535. Siguiendo indicaciones de nativos del asentamiento indígena Chenú, llamado “Sitio de las Aguas Encantadas”, y bajo la guía del esclavo Mario, los fundadores se desplazaron hasta un lugar llamado Hato Molinero. El 24 de junio de 1607, al despuntar el alba, salieron de Hato Molinero y, al mediodía, se detuvieron ante una inmensa ciénaga donde grabaron la imagen de San Juan Bautista en un árbol, nombrando la población San Juan Bautista de Caimito.\n\nDesde la época virreinal, la economía se ha basado en la ganadería y la labranza, actividad impulsada por familias como Avilés, Abreu y los hermanos Manuel y Santiago Arráez. En los periodos de sequía se practicaba la trashumancia, trasladando el ganado a través del río o ciénaga hacia potreros con mejores pastos. Esta tradición ganadera sigue siendo un rasgo distintivo del municipio."
+  },
+  {
+    "slug": "puerto-ibicuy",
+    "name": "Puerto Ibicuy",
+    "kind": "ciudad",
+    "icon": "💬",
+    "users": 105,
+    "votes": 170,
+    "activity": "Baja",
+    "parentName": "Argentina",
+    "parentSlug": "argentina",
+    "provincia": "Provincia de Entre Ríos",
+    "regionSlug": "provincia-de-entre-rios",
+    "channels": [
+      "argentina",
+      "latinoamerica",
+      "chatzona"
+    ],
+    "related": [
+      "baradero",
+      "san-pedro-buenos-aires",
+      "san-antonio-de-areco",
+      "ramallo",
+      "san-andres-de-giles",
+      "argentina",
+      "amistad",
+      "amor"
+    ],
+    "intro": "Puerto Ibicuy, municipio en el delta del Paraná, destaca por su puerto de aguas profundas y su ubicación a orillas del río Paraná Ibicuy.",
+    "aboutTitle": "Puerto Ibicuy y su puerto de aguas profundas en el delta del Paraná",
+    "about": "Puerto Ibicuy es un municipio del departamento Islas del Ibicuy, en la provincia de Entre Ríos, Argentina. La localidad y su zona rural se sitúan a orillas del río Paraná Ibicuy, uno de los brazos del delta del Paraná. Dentro del ejido municipal forman parte los parajes de Mazaruca, Puerto Perazzo, Puerto Constanza y la Estación Libertador General San Martín. El puerto homónimo, conocido también como puerto Ibicuy, es uno de los puertos de aguas profundas más importantes de la provincia.\n\nEl municipio está a 182 km de Buenos Aires, accesible por el complejo ferrovial Zárate‑Brazo Largo y la Ruta Nacional 12, que luego conecta con la RP 45. Desde Rosario se llega cruzando el puente Rosario‑Victoria, tomando la RP 11 y la RN 12 hasta la RP 45. El ejido municipal fue creado por decreto el 27 de junio de 1951, después de la ley provincial n.º 3626 del 5 de septiembre de 1950, y ha sido ampliado en varias oportunidades, entre ellas con la ley n.º 7982 del 22 de septiembre de 1987."
+  },
+  {
+    "slug": "estacion-manuel",
+    "name": "Estación Manuel",
+    "kind": "ciudad",
+    "icon": "💬",
+    "users": 105,
+    "votes": 170,
+    "activity": "Baja",
+    "parentName": "México",
+    "parentSlug": "mexico",
+    "provincia": "Tamaulipas",
+    "regionSlug": "tamaulipas",
+    "channels": [
+      "mexico",
+      "latinoamerica",
+      "chatzona"
+    ],
+    "related": [
+      "tampico",
+      "panuco",
+      "mexico",
+      "amistad",
+      "amor"
+    ],
+    "intro": "Estación Manuel, en el municipio de González, Tamaulipas, tiene 11.468 habitantes y una altitud de 70 m; destaca por actividad comercial y su infraestructura.",
+    "aboutTitle": "Comercio y vida cotidiana en Estación Manuel, Tamaulipas",
+    "about": "Estación Manuel se ubica en el municipio de González, dentro del estado de Tamaulipas, a una altitud de 70 metros sobre el nivel del mar. Según el censo, la población alcanza los 11.468 habitantes. En la localidad existen 2.909 hogares, de los cuales 2.899 son viviendas; 171 de ellas conservan piso de tierra y 426 constan de una sola habitación. La gran mayoría dispone de servicios básicos: 2.809 viviendas cuentan con instalaciones sanitarias, 2.796 están conectadas al suministro público y 2.814 tienen acceso a la energía eléctrica. El comercio constituye la principal actividad económica del pueblo. En el ámbito educativo, la comunidad cuenta con niveles de preescolar, primaria, secundaria y bachillerato. De la población mayor de 15 años, 3.606 poseen estudios incompletos, 1.587 han alcanzado la escolaridad básica y 1.480 cuentan con educación post‑básica. Entre los jóvenes de 15 a 24 años, 571 han asistido a la escuela, y la mediana de años de escolaridad se sitúa en siete."
+  },
+  {
+    "slug": "oiba",
+    "name": "Oiba",
+    "kind": "ciudad",
+    "icon": "💬",
+    "users": 91,
+    "votes": 157,
+    "activity": "Baja",
+    "parentName": "Colombia",
+    "parentSlug": "colombia",
+    "provincia": "Santander",
+    "regionSlug": "santander",
+    "channels": [
+      "colombia",
+      "latinoamerica",
+      "chatzona"
+    ],
+    "related": [
+      "socorro",
+      "san-gil",
+      "barbosa-santander",
+      "duitama",
+      "paipa",
+      "santander",
+      "colombia",
+      "amistad",
+      "amor"
+    ],
+    "intro": "Oiba, municipio santandereano a 151 km de Bucaramanga, destaca como el “Pueblito Pesebre de Colombia” y sus artesanías de caolín.",
+    "aboutTitle": "Río Suárez y artesanías de caolín en Oiba",
+    "about": "Oiba es un municipio del departamento de Santander, ubicado al sur del departamento en la Hoya del río Suárez y a 151 km de Bucaramanga. Cuenta con el corregimiento de Puente Llano. El pueblo se reconoce como “Pueblito Pesebre de Colombia” y es famoso por sus artesanías de caolín y el templo de San Miguel. En sus alrededores se encuentran parajes naturales con caídas de agua, balnearios y la cueva de Cachalú, que atraen a visitantes interesados en la naturaleza y la cultura local.\n\nFundado originalmente con los nombres de Poima o Floiba, la denominación actual se adoptó en 1625. Tras la conquista española, en 1539 el encomendero Pedro Niño González recibió la zona, y en 1540 la hueste del capitán Martín Galeano identificó al cacique Oiba, de cuyo nombre proviene el municipio. Entre sus personajes ilustres destacan los políticos del siglo XIX Vicente Azuero y su hermano Juan Nepomuceno Azuero, así como el capitán Luis Francisco Gómez Niño, pionero de la Fuerza Aérea Colombiana, cuya memoria se conserva en la Base Aérea CT Luis Francisco Gómez Niño."
+  },
+  {
+    "slug": "lardero",
+    "name": "Lardero",
+    "kind": "ciudad",
+    "icon": "💬",
+    "users": 125,
+    "votes": 208,
+    "activity": "Baja",
+    "parentName": "España",
+    "parentSlug": "espana",
+    "provincia": "La Rioja",
+    "regionSlug": "la-rioja",
+    "channels": [
+      "la_rioja",
+      "españa",
+      "chatzona"
+    ],
+    "related": [
+      "logrono",
+      "najera",
+      "haro",
+      "arnedo",
+      "calahorra",
+      "espana",
+      "amistad",
+      "amor"
+    ],
+    "intro": "Con más de diez mil habitantes, Lardero está a 5 km del centro de Logroño y ha crecido como zona residencial desde principios del siglo XXI.",
+    "aboutTitle": "Lardero: entre el valle del Iregua y el pico del Águila",
+    "about": "Lardero es un municipio de La Rioja que limita con la capital, Logroño. Desde el inicio del siglo XXI ha experimentado un gran crecimiento y se ha convertido en una ciudad residencial cercana a Logroño, formando parte del área metropolitana de la capital. Según las cifras oficiales del INE en 2018 superó los diez mil habitantes. Históricamente la actividad principal ha sido la agricultura, destacando el cultivo de uva, melocotones, peras y manzanas. El municipio está integrado en la comarca de Logroño, en la Rioja Media, y se sitúa a tan solo 5 km del centro de la capital. El término municipal está atravesado por la carretera N‑111 entre los pk 324 y 329 y por la autopista AP‑68. El relieve combina una zona llana en el valle del Iregua, donde el núcleo urbano se ubica a 436 m sobre el nivel del mar, y una zona más elevada al oeste, el pico del Águila, cuyo vértice geodésico de Coronilla alcanza los 668 m. La leyenda del gentilicio vincula a los habitantes con la Concatedral de Santa María de la Redonda, situada a 4 km, donde antiguamente anidaban cigüeñas. El ayuntamiento dispone de equipamientos como el complejo Aqualar, el Polideportivo Municipal, el Centro Cívico Entre Ríos y la Biblioteca Municipal."
+  },
+  {
+    "slug": "san-jose-el-idolo",
+    "name": "San José El Ídolo",
+    "kind": "ciudad",
+    "icon": "💬",
+    "users": 119,
+    "votes": 201,
+    "activity": "Baja",
+    "parentName": "Guatemala",
+    "parentSlug": "guatemala",
+    "provincia": "Departamento de Suchitepéquez",
+    "regionSlug": "departamento-de-suchitepequez",
+    "channels": [
+      "guatemala",
+      "latinoamerica",
+      "chatzona"
+    ],
+    "related": [
+      "mazatenango",
+      "solola",
+      "quetzaltenango",
+      "escuintla",
+      "san-marcos-guatemala",
+      "guatemala",
+      "amistad",
+      "amor"
+    ],
+    "intro": "San José El Ídolo, municipio de Suchitepéquez, Guatemala, cuenta con 11.547 habitantes (censo 2018) y se ubica a 22 km de Mazatenango.",
+    "aboutTitle": "San José El Ídolo: clima tropical y cercanía a Mazatenango",
+    "about": "San José El Ídolo es un municipio del departamento de Suchitepéquez, en la región sur‑occidente de Guatemala, cuyo nombre rinde homenaje al santo patrono José de Nazaret. La leyenda local cuenta que viajeros que portaban una gran imagen del santo la dejaron en la aldea porque resultaba demasiado pesada para transportarla. La cabecera municipal presenta un clima tropical según la clasificación de Köppen (Am) y la extensión territorial del municipio es de 88 km².\n\nSegún el censo de 2018, el municipio cuenta con una población de 11.547 habitantes, una densidad de 131 personas por kilómetro cuadrado y una composición étnica de 81 % ladinos y 18 % indígenas, mayoritariamente Kʼicheʼ, Kaqchikel y Mam. San José El Ídolo se sitúa a 22 km de la cabecera departamental, Mazatenango, y limita al norte con Santo Domingo Suchitepéquez, San Antonio Suchitepéquez y San Miguel Panán; al este con Chicacao y Río Bravo; al oeste con Santo Domingo Suchitepéquez; y al sur con Tiquisate, del departamento de Escuintla."
   }
 ];

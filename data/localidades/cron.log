@@ -7160,3 +7160,63 @@ Groq: HT
 [2026-11-28T02:30:07.181Z] aviso: no hay corpus de demanda, la cola se ordena solo por población
 [2026-11-28T02:30:07.233Z] a rehacer: 0 · lote de hoy: 12
 [2026-11-28T02:30:07.234Z] lote sin resultados: no se escribe nada
+[2026-11-29T01:30:06.681Z] aviso: no hay corpus de demanda, la cola se ordena solo por población
+[2026-11-29T01:30:06.692Z] cola: 1204 · lote de hoy: 50
+[2026-11-29T01:30:07.934Z]   ✗ cabanas-oeste: sin fuente utilizable
+[2026-11-29T01:30:28.627Z]   ✗ tezonapa: sin fuente utilizable
+[2026-11-29T01:30:49.320Z]   ✗ playa-vicente: sin fuente utilizable
+[2026-11-29T01:31:14.970Z]   ✗ charagua-pueblo: sin fuente utilizable
+[2026-11-29T01:31:35.673Z]   ✗ tlalixcoyan: sin fuente utilizable
+[2026-11-29T01:31:56.289Z]   ✗ el-refugio-baja-california: sin fuente utilizable
+[2026-11-29T01:32:16.981Z]   ✗ soteapan: sin fuente utilizable
+[2026-11-29T01:32:37.673Z]   ✗ chignautla: sin fuente utilizable
+[2026-11-29T01:32:57.675Z]   ✗ morovis: sin fuente utilizable
+[2026-11-29T01:33:18.575Z]   ✗ tehuipango: sin fuente utilizable
+[2026-11-29T01:33:39.271Z]   ✗ hueytamalco: sin fuente utilizable
+[2026-11-29T01:33:59.949Z]   ✗ yehualtepec: sin fuente utilizable
+[2026-11-29T01:34:20.631Z]   ✗ san-agustin-loxicha: sin fuente utilizable
+[2026-11-29T01:34:41.323Z]   ✗ omealca: sin fuente utilizable
+[2026-11-29T01:35:02.047Z]   ✗ cazones-de-herrera: sin fuente utilizable
+[2026-11-29T01:35:22.049Z]   ✗ huaytara: sin fuente utilizable
+[2026-11-29T01:35:42.773Z]   ✗ quimixtlan: sin fuente utilizable
+[2026-11-29T01:36:03.456Z]   ✗ tochtepec: sin fuente utilizable
+[2026-11-29T01:36:24.234Z]   ✗ acultzingo: sin fuente utilizable
+[2026-11-29T01:36:44.234Z]   ✗ santa-maria-chilchotla: sin fuente utilizable
+[2026-11-29T01:37:04.938Z]   ✗ vega-de-alatorre: sin fuente utilizable
+[2026-11-29T01:37:25.718Z]   ✗ san-antonio-zomeyucan: sin fuente utilizable
+[2026-11-29T01:37:46.338Z]   ✗ valle-grande-lampa: sin fuente utilizable
+[2026-11-29T01:38:19.672Z]   ✗ san-miguel-panan: No se pudo extraer JSON de la respuesta del LLM: objeto sin cerrar
+[2026-11-29T01:39:01.810Z]   ✗ sapillica: controles de calidad: cifra de 5+ dígitos sin separador de miles
+[2026-11-29T01:39:44.355Z]   ✗ gonzanama: controles de calidad: aboutTitle genérico: "Queso y turismo ecológico en Gonzanamá, Loja"
+[2026-11-29T01:40:42.347Z]   ✗ cuichapa: rechazada tras corrección: El material de origen no menciona que el municipio tenga un 'relieve predominantemente accidentado'.; El material de origen no afirma que San Isidro Labrador sea el 'patrón del municipio' ni menciona 
+[2026-11-29T01:42:12.908Z]   ✗ puerto-tirol: fraseo calcado de villa-berthet: "de la provincia del chaco argentina cabecera"
+[2026-11-29T01:43:18.405Z]   ✓ moho (Perú) — escribió Groq, verificó Gemini
+[2026-11-29T01:44:04.176Z]   ✗ nueva-helvecia-departamento-de-colonia: rechazada tras corrección: La afirmación 'lo que le confiere una posición estratégica dentro de la región' no aparece ni está respaldada en el material de origen.
+[2026-11-29T01:44:46.436Z]   ✗ ebejico: fraseo calcado de canasgordas: "un municipio de la subregion occidente del"
+[2026-11-29T01:45:57.145Z]   ✗ mariano-damaso-beraun: controles de calidad: cifra de 5+ dígitos sin separador de miles
+[2026-11-29T01:46:29.371Z]   ✗ pueblo-nuevo-departamento-de-suchitepequez: fraseo calcado de santa-barbara-guatemala: "un municipio del departamento de suchitepequez situado"
+[2026-11-29T01:47:24.335Z]   ✗ citlaltepetl: fraseo calcado de tihuatlan: "es un municipio del estado de veracruz"
+[2026-11-29T01:48:19.524Z]   ✗ yecuatla: fraseo calcado de san-juan-evangelista: "un municipio del estado de veracruz ubicado"
+[2026-11-29T01:49:04.141Z]   ✓ san-carlos-yautepec (México) — escribió Groq, verificó Gemini
+[2026-11-29T01:49:39.691Z]   ✗ san-jose-chiltepec: fraseo calcado de santos-reyes-nopala: "uno de los 570 municipios que conforman"
+[2026-11-29T01:50:00.589Z]   ✗ departamento-la-paz: es una división administrativa, no una localidad
+[2026-11-29T01:51:07.272Z]   ✓ caimito (Colombia) — escribió Groq, verificó Gemini
+[2026-11-29T01:52:43.545Z]   ✓ puerto-ibicuy (Argentina) — escribió Groq, verificó Gemini
+[2026-11-29T01:53:21.264Z]   ✗ jalpan: fraseo calcado de venustiano-carranza-mexico: "es uno de los 217 municipios del"
+[2026-11-29T01:54:24.693Z]   ✓ estacion-manuel (México) — escribió Groq, verificó Gemini
+[2026-11-29T01:55:03.192Z]   ✓ oiba (Colombia) — escribió Groq, verificó Gemini
+[2026-11-29T01:56:12.160Z]   ✓ lardero (España) — escribió Groq, verificó Gemini
+[2026-11-29T01:56:57.738Z]   ✗ duverge: fraseo calcado de sabana-iglesia: "segun el censo nacional de 2022 el"
+[2026-11-29T01:57:42.828Z]   ✗ huite: fraseo calcado de masagua: "de la republica de guatemala el toponimo"
+[2026-11-29T01:58:14.050Z]   ✓ san-jose-el-idolo (Guatemala) — escribió Groq, verificó Gemini
+[2026-11-29T01:59:00.847Z]   ✗ galvarino: fraseo calcado de vilcun: "de la provincia de cautin en la"
+[2026-11-29T01:59:49.133Z]   ✗ santa-maria-huazolotitlan: fraseo calcado de santiago-pinotepa-nacional: "es uno de los 570 municipios del"
+[2026-11-29T02:01:02.128Z]   ✗ tocumbo: No se pudo extraer JSON de la respuesta del LLM
+[2026-11-29T02:01:35.450Z]   ✗ caynarachi: Todos los proveedores LLM fallaron: Cerebras: HTTP 402 {"message":"Payment required to access this resource. Visit your billing tab.","type":"payment_required_error","param":"quota","code":"payment_required"} Cerebras: HTTP 402 {"message":"Payment required to access this resource. Visit your billing tab.","type":"payment_required_error","param":"quota","code":"payment_required"} Cerebras: HTTP 402 {"message":"Payment required to access this resource. Visit your billing tab.","type":"payment_required_error","param":"quota","code":"payment_required"} Mistral: HTTP 403 {"object":"error","message":"This model is not available in your subscription tier","type":"tier_not_allowed","param":null,"cod
+[2026-11-29T02:02:04.345Z]   ✗ san-gregorio-: Todos los proveedores LLM fallaron: Cerebras: HTTP 402 {"message":"Payment required to access this resource. Visit your billing tab.","type":"payment_required_error","param":"quota","code":"payment_required"} Cerebras: HTTP 402 {"message":"Payment required to access this resource. Visit your billing tab.","type":"payment_required_error","param":"quota","code":"payment_required"} Cerebras: HTTP 402 {"message":"Payment required to access this resource. Visit your billing tab.","type":"payment_required_error","param":"quota","code":"payment_required"} Mistral: HTTP 403 {"object":"error","message":"This model is not available in your subscription tier","type":"tier_not_allowed","param":null,"cod
+[2026-11-29T02:02:31.650Z]   ✗ saman: Todos los proveedores LLM fallaron: Cerebras: HTTP 402 {"message":"Payment required to access this resource. Visit your billing tab.","type":"payment_required_error","param":"quota","code":"payment_required"} Cerebras: HTTP 402 {"message":"Payment required to access this resource. Visit your billing tab.","type":"payment_required_error","param":"quota","code":"payment_required"} Cerebras: HTTP 402 {"message":"Payment required to access this resource. Visit your billing tab.","type":"payment_required_error","param":"quota","code":"payment_required"} Mistral: HTTP 403 {"object":"error","message":"This model is not available in your subscription tier","type":"tier_not_allowed","param":null,"cod
+[2026-11-29T02:04:33.747Z]   ✗ ayapata: Todos los proveedores LLM fallaron: Cerebras: HTTP 402 {"message":"Payment required to access this resource. Visit your billing tab.","type":"payment_required_error","param":"quota","code":"payment_required"} Cerebras: HTTP 402 {"message":"Payment required to access this resource. Visit your billing tab.","type":"payment_required_error","param":"quota","code":"payment_required"} Cerebras: HTTP 402 {"message":"Payment required to access this resource. Visit your billing tab.","type":"payment_required_error","param":"quota","code":"payment_required"} Mistral: HTTP 403 {"object":"error","message":"This model is not available in your subscription tier","type":"tier_not_allowed","param":null,"cod
+[2026-11-29T02:05:28.398Z]   ✗ mina-clavero: Todos los proveedores LLM fallaron: Cerebras: HTTP 402 {"message":"Payment required to access this resource. Visit your billing tab.","type":"payment_required_error","param":"quota","code":"payment_required"} Cerebras: HTTP 402 {"message":"Payment required to access this resource. Visit your billing tab.","type":"payment_required_error","param":"quota","code":"payment_required"} Cerebras: HTTP 402 {"message":"Payment required to access this resource. Visit your billing tab.","type":"payment_required_error","param":"quota","code":"payment_required"} Mistral: HTTP 403 {"object":"error","message":"This model is not available in your subscription tier","type":"tier_not_allowed","param":null,"cod
+[2026-11-29T02:05:57.130Z]   ✗ los-ralos: Todos los proveedores LLM fallaron: Cerebras: HTTP 402 {"message":"Payment required to access this resource. Visit your billing tab.","type":"payment_required_error","param":"quota","code":"payment_required"} Cerebras: HTTP 402 {"message":"Payment required to access this resource. Visit your billing tab.","type":"payment_required_error","param":"quota","code":"payment_required"} Cerebras: HTTP 402 {"message":"Payment required to access this resource. Visit your billing tab.","type":"payment_required_error","param":"quota","code":"payment_required"} Mistral: HTTP 403 {"object":"error","message":"This model is not available in your subscription tier","type":"tier_not_allowed","param":null,"cod
+[2026-11-29T02:05:57.131Z] sin cuota en ningún proveedor: se cierra el lote y se guarda lo hecho
+[2026-11-29T02:05:57.465Z] publicadas 8 salas · acumuladas 1730 · quedan 1196 en cola
