@@ -7277,3 +7277,6 @@ Groq: HT
 [2026-11-30T01:59:55.734Z]   ✗ huillapima: Todos los proveedores LLM fallaron: Cerebras: HTTP 402 {"message":"Payment required to access this resource. Visit your billing tab.","type":"payment_required_error","param":"quota","code":"payment_required"} Cerebras: HTTP 402 {"message":"Payment required to access this resource. Visit your billing tab.","type":"payment_required_error","param":"quota","code":"payment_required"} Cerebras: HTTP 402 {"message":"Payment required to access this resource. Visit your billing tab.","type":"payment_required_error","param":"quota","code":"payment_required"} Mistral: HTTP 403 {"object":"error","message":"This model is not available in your subscription tier","type":"tier_not_allowed","param":null,"cod
 [2026-11-30T01:59:55.734Z] sin cuota en ningún proveedor: se cierra el lote y se guarda lo hecho
 [2026-11-30T01:59:56.001Z] publicadas 6 salas · acumuladas 1736 · quedan 1186 en cola
+[2026-11-30T02:30:07.453Z] aviso: no hay corpus de demanda, la cola se ordena solo por población
+[2026-11-30T02:30:07.507Z] a rehacer: 0 · lote de hoy: 12
+[2026-11-30T02:30:07.507Z] lote sin resultados: no se escribe nada
