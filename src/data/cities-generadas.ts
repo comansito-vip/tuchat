@@ -51450,5 +51450,186 @@ export const CITIES_GENERADAS: Place[] = [
     "intro": "San José El Ídolo, municipio de Suchitepéquez, Guatemala, cuenta con 11.547 habitantes (censo 2018) y se ubica a 22 km de Mazatenango.",
     "aboutTitle": "San José El Ídolo: clima tropical y cercanía a Mazatenango",
     "about": "San José El Ídolo es un municipio del departamento de Suchitepéquez, en la región sur‑occidente de Guatemala, cuyo nombre rinde homenaje al santo patrono José de Nazaret. La leyenda local cuenta que viajeros que portaban una gran imagen del santo la dejaron en la aldea porque resultaba demasiado pesada para transportarla. La cabecera municipal presenta un clima tropical según la clasificación de Köppen (Am) y la extensión territorial del municipio es de 88 km².\n\nSegún el censo de 2018, el municipio cuenta con una población de 11.547 habitantes, una densidad de 131 personas por kilómetro cuadrado y una composición étnica de 81 % ladinos y 18 % indígenas, mayoritariamente Kʼicheʼ, Kaqchikel y Mam. San José El Ídolo se sitúa a 22 km de la cabecera departamental, Mazatenango, y limita al norte con Santo Domingo Suchitepéquez, San Antonio Suchitepéquez y San Miguel Panán; al este con Chicacao y Río Bravo; al oeste con Santo Domingo Suchitepéquez; y al sur con Tiquisate, del departamento de Escuintla."
+  },
+  {
+    "slug": "yecuatla",
+    "name": "Yecuatla",
+    "kind": "ciudad",
+    "icon": "💬",
+    "users": 99,
+    "votes": 168,
+    "activity": "Baja",
+    "parentName": "México",
+    "parentSlug": "mexico",
+    "provincia": "Estado de Veracruz",
+    "regionSlug": "estado-de-veracruz",
+    "channels": [
+      "mexico",
+      "latinoamerica",
+      "chatzona"
+    ],
+    "related": [
+      "misantla",
+      "banderilla",
+      "villa-independencia",
+      "martinez-de-la-torre",
+      "xalapa",
+      "mexico",
+      "amistad",
+      "amor"
+    ],
+    "intro": "Yecuatla, municipio del norte de Veracruz en la región de Nautla, celebra su carnaval en febrero y la fiesta de la Virgen de la Asunción en agosto.",
+    "aboutTitle": "Fiestas tradicionales y ubicación de Yecuatla en Nautla",
+    "about": "Yecuatla se encuentra ubicado en la zona norte del Estado de Veracruz, dentro de la región denominada Nautla. Es uno de los 212 municipios del Estado de Veracruz, situado en la zona norte de la entidad dentro de la región de Nautla. Se ubica en las coordenadas 19°52” latitud norte y 96°47” longitud oeste, a una altitud de 420 metros sobre el nivel del mar. El clima es regularmente cálido, con abundantes lluvias en verano y algunas en otoño. Limita al norte y al este con Colipa, al sur con Chiconquiaco y al oeste con Misantla. Según el censo de 2020, el municipio cuenta con 63 localidades. Entre sus tradiciones destacan varias fiestas: el carnaval se celebra en febrero, la fiesta en honor a la Virgen de la Asunción tiene lugar en agosto y en mayo se lleva a cabo la conocida fiesta de primavera. Estas celebraciones forman parte importante de la vida cultural del municipio."
+  },
+  {
+    "slug": "jalpan",
+    "name": "Jalpan",
+    "kind": "ciudad",
+    "icon": "💬",
+    "users": 105,
+    "votes": 170,
+    "activity": "Baja",
+    "parentName": "México",
+    "parentSlug": "mexico",
+    "provincia": "Puebla",
+    "regionSlug": "puebla",
+    "channels": [
+      "puebla",
+      "mexico",
+      "latinoamerica",
+      "chatzona"
+    ],
+    "related": [
+      "xicotepec-de-juarez",
+      "huauchinango",
+      "coatzintla",
+      "poza-rica-de-hidalgo",
+      "alamo",
+      "puebla",
+      "mexico",
+      "amistad",
+      "amor"
+    ],
+    "intro": "Jalpan, municipio de Puebla con 12.050 habitantes (2020), se asienta en la Sierra Norte y cubre 206,05 km² de paisaje montañoso.",
+    "aboutTitle": "Jalpan: municipio serrano de 206 km² en la Sierra Norte de Puebla",
+    "about": "Jalpan es un municipio del estado de Puebla, México, cuya cabecera lleva el mismo nombre. El topónimo proviene del náhuatl Xelli, pan, tepetl, que significa ‘arena, sobre o encima, cerro’. Situado en la región socioeconómica de la Sierra Norte, el municipio abarca 206.05 km² y limita al norte con Pantepec, al sur con Tlacuilotepec y Xicotepec, al este con Veracruz y al oeste con Hidalgo.\n\nEl territorio fue habitado en la época prehispánica por grupos totonacas y otomíes, tributarios del señorío de Texcoco. En el siglo XIX formó parte del distrito de Huauchinango; en 1895 se constituyó como municipio libre, perdió esa condición en 1951 y la recuperó en 1960. Según el censo de 2020, la población total fue 12,050 habitantes, de los cuales el 52.6 % son mujeres. Los rangos de edad más numerosos son de 10 a 14 años (1,254 habitantes), 5 a 9 años (1,236) y 15 a 19 años (1,115). En ese mismo año el municipio contaba con 75 localidades."
+  },
+  {
+    "slug": "duverge",
+    "name": "Duvergé",
+    "kind": "ciudad",
+    "icon": "💬",
+    "users": 94,
+    "votes": 150,
+    "activity": "Baja",
+    "parentName": "República Dominicana",
+    "parentSlug": "republica-dominicana",
+    "provincia": "Independencia",
+    "regionSlug": "independencia",
+    "channels": [
+      "republica_dominicana",
+      "latinoamerica",
+      "chatzona"
+    ],
+    "related": [
+      "barahona",
+      "republica-dominicana",
+      "amistad",
+      "amor"
+    ],
+    "intro": "Duvergé, municipio de Independencia, se convirtió en municipio el 22 de junio de 1891 y según el censo 2022 cuenta con 14.125 habitantes.",
+    "aboutTitle": "Fundación y evolución histórica de Duvergé, Independencia",
+    "about": "Duvergé es un municipio situado en la provincia de Independencia, República Dominicana. Los primeros colonos fueron los caballeros Cristóbal Pérez y María del Pulgar, que en 1772 fundaron el poblado de Las Damas en la zona de Bermesí. El crecimiento comercial y demográfico llevó a que en 1876 el poblado fuera elevado a puesto cantonal y, el 22 de junio de 1891, se le concedió la categoría de municipio mediante el Decreto n.º 3057, adoptando el nombre de Duvergé en honor al general Antonio Duvergé Duval.\n\nEl municipio permaneció bajo la jurisdicción de Barahona hasta el 18 de marzo de 1943, cuando, tras la visita del presidente Rafael Leónidas Trujillo, se segregó formando la nueva provincia de Bahoruco junto a Neiba, La Descubierta y Tamayó. Según el Censo Nacional de Población y Vivienda de 2022, Duvergé cuenta con 14 125 habitantes, de los cuales el 80,84 % reside en áreas urbanas."
+  },
+  {
+    "slug": "galvarino",
+    "name": "Galvarino",
+    "kind": "ciudad",
+    "icon": "💬",
+    "users": 98,
+    "votes": 170,
+    "activity": "Baja",
+    "parentName": "Chile",
+    "parentSlug": "chile",
+    "provincia": "Región de La Araucanía",
+    "regionSlug": "region-de-la-araucania",
+    "channels": [
+      "chile",
+      "latinoamerica",
+      "chatzona"
+    ],
+    "related": [
+      "temuco",
+      "los-angeles-chile",
+      "chile",
+      "amistad",
+      "amor"
+    ],
+    "intro": "Galvarino, comuna de La Araucanía, se ubica a 35 km al norponiente de Temuco y fue la segunda en oficializar el mapudungún.",
+    "aboutTitle": "Galvarino y el río Quillén: historia y cultura",
+    "about": "Galvarino es una comuna y pueblo del sur de Chile, ubicado en la Provincia de Cautín, Región de La Araucanía. Según el Censo 2017 cuenta con 12.633 habitantes y se sitúa a 35 km al norponiente de Temuco (48 km por carretera) y a 683 km al sur de Santiago. Limita al norte con Traiguén y Lumaco, al sur con Cholchol y Temuco, al este con Lautaro y Perquenco y al oeste nuevamente con Lumaco. El núcleo urbano principal, el pueblo de Galvarino, concentra aproximadamente 4.400 residentes.\n\nEl nombre de la comuna rinde homenaje al guerrero mapuche Galvarino, quien fue capturado, mutilado y ejecutado el 30 de noviembre de 1557. El Fuerte Galvarino se fundó el 22 de abril de 1882 al margen izquierdo del río Quillén, y la demarcación del poblado se realizó en la primavera de 1886. Galvarino destaca por ser la segunda comuna de Chile en oficializar el mapudungún y la primera en hacerlo en el territorio continental del país."
+  },
+  {
+    "slug": "tocumbo",
+    "name": "Tocumbo",
+    "kind": "ciudad",
+    "icon": "💬",
+    "users": 96,
+    "votes": 165,
+    "activity": "Baja",
+    "parentName": "México",
+    "parentSlug": "mexico",
+    "provincia": "Michoacán",
+    "regionSlug": "michoacan",
+    "channels": [
+      "mexico",
+      "latinoamerica",
+      "chatzona"
+    ],
+    "related": [
+      "uruapan",
+      "tamazula-de-gordiano",
+      "la-barca",
+      "jamay",
+      "ocotlan",
+      "mexico",
+      "amistad",
+      "amor"
+    ],
+    "intro": "Tocumbo, municipio de Michoacán, lleva el nombre purépecha que significa ‘pinabete’ o ‘ciprés’ y conserva su historia desde la era teca.",
+    "aboutTitle": "El origen purépecha del nombre y la historia colonial de Tocumbo",
+    "about": "Tocumbo es uno de los 113 municipios de Michoacán y su cabecera lleva el mismo nombre. El topónimo proviene del purépecha tuhcumu, que significa ‘pinabete’ o ‘ciprés’. En la época prehispánica el territorio perteneció al pueblo teco y luego al imperio purépecha. Fue conquistado por Cristóbal de Olid y pasó a formar parte de Tingüindín, bajo la alcaldía mayor de Peribán. En el siglo XVII integró la estancia de Doña Andrea de Luna, situada a dos leguas al sur de la cabecera de Tingüindín, donde vivían veinticuatro familias de españoles, mulatos y mestizos. Las haciendas jesuitas produjeron gran cantidad de trigo hasta su expulsión en 1767; después la propiedad pasó a José Godinez y socios y, alrededor de 1800, una congregación de los señores Andrade, Chávez, Godinez, Medina, Alcázar y Villanueva adquirió tierras locales. Durante la guerra de independencia Tocumbo fue foco de acción insurgente de los hermanos Guzmán y la zona sufrió una gran devastación. En 1867 la localidad fue ocupada por tropas francesas, sirviendo como paso obligado entre Uruapan y Tierra Caliente."
+  },
+  {
+    "slug": "los-ralos",
+    "name": "Los Ralos",
+    "kind": "ciudad",
+    "icon": "💬",
+    "users": 119,
+    "votes": 196,
+    "activity": "Baja",
+    "parentName": "Argentina",
+    "parentSlug": "argentina",
+    "provincia": "Provincia de Tucumán",
+    "regionSlug": "provincia-de-tucuman",
+    "channels": [
+      "argentina",
+      "latinoamerica",
+      "chatzona"
+    ],
+    "related": [
+      "tucuman",
+      "lules",
+      "famailla",
+      "monteros",
+      "termas-de-rio-hondo",
+      "argentina",
+      "amistad",
+      "amor"
+    ],
+    "intro": "Los Ralos, ciudad del este tucumano a 22 km de San Miguel de Tucumán, tiene 9.429 habitantes (censo 2010) y conserva su historia ligada al ingenio azucarero.",
+    "aboutTitle": "Ingenio Azucarero Los Ralos y su legado histórico",
+    "about": "Los Ralos es una ciudad ubicada al este de la Provincia de Tucumán, en el departamento Cruz Alta, a 22 km de San Miguel de Tucumán. Según el censo de 2010 cuenta con 9.429 habitantes, lo que supuso un aumento del 23 % respecto a los 7.662 registrados en 2001. El municipio incluye las localidades de Villa Recaste, Villa Tercera y La Lolita.\n\nEl nombre procede de los claros de pastizales o “ralos” que caracterizaban la llanura entre las yungas del Aconquija y el monte santiagueño. Actualmente el territorio se dedica al cultivo de caña de azúcar, soja, maíz y trigo. La fundación se sitúa alrededor de 1867 o 1876, fecha que aparece en una inscripción del edificio principal desaparecido. En 1876, bajo la presidencia de Nicolás Avellaneda, se inauguró el ferrocarril que unía el Puerto de Rosario con San Miguel de Tucumán, y en el mismo año comenzó la actividad del Ingenio Azucarero Los Ralos, propiedad de la familia Avellaneda. El cierre del ingenio en 1965 provocó una profunda precarización laboral y desempleo en la zona."
   }
 ];
