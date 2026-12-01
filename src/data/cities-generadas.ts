@@ -51631,5 +51631,237 @@ export const CITIES_GENERADAS: Place[] = [
     "intro": "Los Ralos, ciudad del este tucumano a 22 km de San Miguel de Tucumán, tiene 9.429 habitantes (censo 2010) y conserva su historia ligada al ingenio azucarero.",
     "aboutTitle": "Ingenio Azucarero Los Ralos y su legado histórico",
     "about": "Los Ralos es una ciudad ubicada al este de la Provincia de Tucumán, en el departamento Cruz Alta, a 22 km de San Miguel de Tucumán. Según el censo de 2010 cuenta con 9.429 habitantes, lo que supuso un aumento del 23 % respecto a los 7.662 registrados en 2001. El municipio incluye las localidades de Villa Recaste, Villa Tercera y La Lolita.\n\nEl nombre procede de los claros de pastizales o “ralos” que caracterizaban la llanura entre las yungas del Aconquija y el monte santiagueño. Actualmente el territorio se dedica al cultivo de caña de azúcar, soja, maíz y trigo. La fundación se sitúa alrededor de 1867 o 1876, fecha que aparece en una inscripción del edificio principal desaparecido. En 1876, bajo la presidencia de Nicolás Avellaneda, se inauguró el ferrocarril que unía el Puerto de Rosario con San Miguel de Tucumán, y en el mismo año comenzó la actividad del Ingenio Azucarero Los Ralos, propiedad de la familia Avellaneda. El cierre del ingenio en 1965 provocó una profunda precarización laboral y desempleo en la zona."
+  },
+  {
+    "slug": "san-jose-chiltepec",
+    "name": "San José Chiltepec",
+    "kind": "ciudad",
+    "icon": "💬",
+    "users": 126,
+    "votes": 202,
+    "activity": "Baja",
+    "parentName": "México",
+    "parentSlug": "mexico",
+    "provincia": "Estado de Oaxaca",
+    "regionSlug": "estado-de-oaxaca",
+    "channels": [
+      "mexico",
+      "latinoamerica",
+      "chatzona"
+    ],
+    "related": [
+      "tres-valles",
+      "cosamaloapan",
+      "isla",
+      "carlos-a-carrillo",
+      "tierra-blanca",
+      "mexico",
+      "amistad",
+      "amor"
+    ],
+    "intro": "San José Chiltepec, municipio oaxaqueño del distrito de Tuxtepec, cuenta con 11.310 habitantes según el censo 2020 y una superficie de 193.769 km².",
+    "aboutTitle": "San José Chiltepec, municipio del distrito de Tuxtepec",
+    "about": "San José Chiltepec es un municipio del estado de Oaxaca, ubicado en el noroeste del territorio y perteneciente al distrito de Tuxtepec dentro de la Región Papaloapan. Su superficie territorial abarca 193.769 kilómetros cuadrados, lo que representa el 0.18 % de la superficie estatal. Las coordenadas geográficas del municipio se sitúan entre los 17°50′ y 18°1′ de latitud norte y entre los 96°1′ y 96°13′ de longitud oeste, y su altitud varía desde el nivel del mar hasta un máximo de 800 metros.\n\nSegún el Censo de Población y Vivienda 2020, San José Chiltepec cuenta con 11.310 habitantes, de los que 5.849 son mujeres y 5.461 hombres, lo que da una densidad de 56.87 personas por kilómetro cuadrado. En ese mismo censo el municipio registró 37 localidades. Limita al norte y al este con San Juan Bautista Tuxtepec y al oeste y al sur con Santa María Jacatepec. Políticamente forma parte del distrito electoral local 3 de Oaxaca, con cabecera en Loma Bonita, y del distrito electoral federal 1 de Oaxaca, cuya cabecera es San Juan Bautista Tuxtepec."
+  },
+  {
+    "slug": "huite",
+    "name": "Huité",
+    "kind": "ciudad",
+    "icon": "💬",
+    "users": 123,
+    "votes": 212,
+    "activity": "Baja",
+    "parentName": "Guatemala",
+    "parentSlug": "guatemala",
+    "provincia": "Departamento de Zacapa",
+    "regionSlug": "departamento-de-zacapa",
+    "channels": [
+      "guatemala",
+      "latinoamerica",
+      "chatzona"
+    ],
+    "related": [
+      "chiquimula",
+      "guatemala",
+      "ciudad-de-guatemala",
+      "coban",
+      "mixco",
+      "amistad",
+      "amor"
+    ],
+    "intro": "Huité, municipio del departamento de Zacapa fundado el 31 de mayo de 1958, tiene clima de estepa desértica (BsH) y se sitúa al oriente de Guatemala.",
+    "aboutTitle": "Huité: origen del nombre y clima de estepa desértica",
+    "about": "Huité, cuyo nombre proviene del náhuatl «wihti», que significa “camino o medio de comunicación entre dos lugares”, fue originalmente un potrero del municipio de Cabañas. En 1957 se erigió como municipio independiente y su primer alcalde tomó posesión el 31 de mayo de 1958, fecha que se considera la fundación oficial. La cabecera municipal presenta un clima de estepa desértica, clasificado por Köppen como BsH, lo que implica temperaturas elevadas y escasas precipitaciones. Huité se encuentra en el departamento de Zacapa, al oriente de Guatemala. Limita al norte con el municipio de Teculután, al este con Estanzuela y San Jorge, al sur con el departamento de Chiquimula y al oeste con Cabañas. La toponimia del municipio refleja la influencia de los soldados tlaxcaltecas y cholultecas que acompañaron a la conquista española en el siglo XVI, combinando nombres de santos católicos con términos de origen náhuatl. El gobierno municipal está regulado por la legislación nacional, con el código municipal que establece al concejo como órgano superior de deliberación desde 1985."
+  },
+  {
+    "slug": "saman",
+    "name": "Samán",
+    "kind": "ciudad",
+    "icon": "💬",
+    "users": 113,
+    "votes": 195,
+    "activity": "Baja",
+    "parentName": "Perú",
+    "parentSlug": "peru",
+    "provincia": "Departamento de Puno",
+    "regionSlug": "departamento-de-puno",
+    "channels": [
+      "peru",
+      "latinoamerica",
+      "chatzona"
+    ],
+    "related": [
+      "juliaca",
+      "puno",
+      "peru",
+      "amistad",
+      "amor"
+    ],
+    "intro": "Samán, distrito de Azángaro en Puno, Perú, se extiende sobre 188,59 km² a 3.829 m.s.n.m. y cuenta con un centro arqueológico de gran magnitud.",
+    "aboutTitle": "Centro arqueológico y altitud de Samán, Puno",
+    "about": "Samán es un distrito de la provincia de Azángaro, en el departamento peruano de Puno. Según el Instituto Nacional de Estadística e Informática, abarca una superficie total de 188,59 km² y se sitúa a 3 829 metros sobre el nivel del mar. En el censo de 2007 la población alcanzó los 14 314 habitantes, lo que daba una densidad de 75,9 personas por km². El distrito comprende cuatro centros poblados: Muni Grande, Jasana Grande, Chucaripo y Quejón Mocco, y su capital lleva el mismo nombre, Samán.\n\nDesde sus primeros años de la República, Samán ha mantenido una fuerte identidad cultural. Forma parte de la diócesis de Puno, bajo la arquidiócesis de Arequipa. La administración municipal, para el periodo 2023‑2026, está encabezada por el alcalde Freddy Anthony Yana Ccaccasaca. Entre sus atractivos destaca un centro arqueológico que conserva vestigios de civilizaciones antiguas, considerado de gran magnitud tanto cultural como natural. Estas características hacen de Samán un territorio de importancia histórica y turística dentro del sur del Perú."
+  },
+  {
+    "slug": "tinum",
+    "name": "Tinum",
+    "kind": "ciudad",
+    "icon": "💬",
+    "users": 118,
+    "votes": 194,
+    "activity": "Baja",
+    "parentName": "México",
+    "parentSlug": "mexico",
+    "provincia": "Yucatán",
+    "regionSlug": "yucatan",
+    "channels": [
+      "yucatan",
+      "mexico",
+      "latinoamerica",
+      "chatzona"
+    ],
+    "related": [
+      "yucatan",
+      "mexico",
+      "amistad",
+      "amor"
+    ],
+    "intro": "Tinum, municipio de Yucatán, abarca 393.44 km² entre latitudes 20°37′‑20°52′ N y longitudes 88°18′‑88°42′ O, situado a 7‑10 m sobre el nivel del mar.",
+    "aboutTitle": "Tinum: origen maya y límites geográficos de Yucatán",
+    "about": "Tinum es uno de los 106 municipios del estado de Yucatán, cuya cabecera municipal lleva el mismo nombre. El topónimo proviene del maya, donde ti'i significa “allá” y num “demasiado” o “abundancia”, traducido literalmente como “Allí, demasiado”. Los primeros asentamientos mayas datan al menos del siglo VI, y los Chanes, procedentes de la zona lacustre de Bacalar, fundaron allí lugares como Chichén Itzá, alcanzando su apogeo entre los siglos XI y XII. La arquitectura de la comarca muestra la mezcla de influencias que recibieron los mayas. En los siglos XIV y XV la región formó parte del cacicazgo de los cupules y, en 1565, ya existía una encomienda. Durante la colonia el municipio quedó bajo la jurisdicción de Valladolid y mantuvo esa dependencia en el siglo XIX. En 1912 la finca rústica Kuyché se incorporó a Tinúm, en 1914 la finca Chuca pasó a Dzitás, y en 1918 se erigió el municipio libre de Tinúm. Geográficamente se sitúa entre 20°37′‑20°52′ N y 88°18′‑88°42′ O, a una altitud de 7 a 10 metros sobre el nivel del mar, con una superficie de 393.44 km². Limita al norte con Dzitás, al este con Uayma, al sureste con Kaua, al sur con Chankon y al oeste con Yaxcabá."
+  },
+  {
+    "slug": "mazan",
+    "name": "Mazán",
+    "kind": "ciudad",
+    "icon": "💬",
+    "users": 122,
+    "votes": 213,
+    "activity": "Baja",
+    "parentName": "Perú",
+    "parentSlug": "peru",
+    "provincia": "Departamento de Loreto",
+    "regionSlug": "departamento-de-loreto",
+    "channels": [
+      "peru",
+      "latinoamerica",
+      "chatzona"
+    ],
+    "related": [
+      "iquitos",
+      "tarapoto",
+      "peru",
+      "amistad",
+      "amor"
+    ],
+    "intro": "Mazán, distrito de Maynas en Loreto, Perú, tiene 3 626 habitantes en su capital a 103 m s.n.m. y se constituyó como distrito el 2 de julio de 1943.",
+    "aboutTitle": "Mazán: distrito histórico de Maynas y su diversidad étnica",
+    "about": "Mazán es uno de los once distritos que integran la provincia de Maynas, en el departamento de Loreto, al oeste del Perú. Administrativamente pertenece al Vicariato Apostólico de San José de Amazonas. La capital del distrito se ubica a 103 m sobre el nivel del mar y concentra 3 626 habitantes. El origen del poblado se remonta a 1887, cuando el señor Elías Andrade Ganges fundó una comunidad ecuatoriana que, a principios del siglo XX, pasó al dominio peruano. El 2 de julio de 1943, mediante la Ley Nº 9815 y bajo el gobierno del presidente Manuel Prado Ugarteche, se declaró distrito. En la zona conviven etnias como los tucanos, autodenominados Maijuna, y los quechuas del Napo, conocidos como Napuruna o Kichwaruna. Desde el inicio de 2023 se impulsan proyectos de infraestructura que incluyen la construcción de veredas de cuatro metros de ancho, puentes que conecten comunidades, electrificación y sistemas de agua y desagüe, con el objetivo de mejorar la calidad de vida de la población."
+  },
+  {
+    "slug": "huillapima",
+    "name": "Huillapima",
+    "kind": "ciudad",
+    "icon": "💬",
+    "users": 123,
+    "votes": 202,
+    "activity": "Baja",
+    "parentName": "Argentina",
+    "parentSlug": "argentina",
+    "provincia": "Provincia de Catamarca",
+    "regionSlug": "provincia-de-catamarca",
+    "channels": [
+      "argentina",
+      "latinoamerica",
+      "chatzona"
+    ],
+    "related": [
+      "catamarca",
+      "frias",
+      "la-rioja-argentina",
+      "argentina",
+      "amistad",
+      "amor"
+    ],
+    "intro": "Huillapima, a 451 m s.n.m. en la falda oriental de la sierra de Ambato, tiene 2.416 habitantes (censo 2010) y la iglesia de la Virgen de Luján.",
+    "aboutTitle": "Huillapima: localidad de la sierra de Ambato y su iglesia",
+    "about": "Huillapima es una localidad y comuna cabecera del municipio homónimo del departamento Capayán, en la provincia de Catamarca, Argentina. La localidad se sitúa al sur de la ciudad de San Fernando del Valle de Catamarca, a la que se accede por la Ruta Nacional 38. Con una altitud de aproximadamente 451 metros sobre el nivel del mar, se ubica en el comienzo del Altiplano andino, en la falda oriental de la sierra de Ambato, a unos 1 600 kilómetros de la capital federal.\n\nEn el centro del pueblo destaca la iglesia con la imagen entronizada de la Virgen de Luján, un punto de referencia para los habitantes. La comunidad cuenta también con la Biblioteca Popular José María Ramos Mejía, que sirve como centro cultural. Según datos del INDEC, la población pasó de 2 139 habitantes en 2001 a 2 416 en 2010, lo que supone un incremento del 13 por ciento en la última década. El incremento del 13 % entre 2001 y 2010 muestra una tendencia al alza."
+  },
+  {
+    "slug": "macultepec",
+    "name": "Macultepec",
+    "kind": "ciudad",
+    "icon": "💬",
+    "users": 98,
+    "votes": 160,
+    "activity": "Baja",
+    "parentName": "México",
+    "parentSlug": "mexico",
+    "provincia": "Tabasco",
+    "regionSlug": "tabasco",
+    "channels": [
+      "tabasco",
+      "mexico",
+      "latinoamerica",
+      "chatzona"
+    ],
+    "related": [
+      "villahermosa",
+      "tabasco",
+      "mexico",
+      "amistad",
+      "amor"
+    ],
+    "intro": "Macultepec, villa del municipio de Centro en Tabasco, cuenta con 11.848 habitantes y su nombre náhuatl significa 'lugar sobre cinco lomas'.",
+    "aboutTitle": "Macultepec: origen náhuatl y su papel histórico en Tabasco",
+    "about": "Macultepec es una localidad perteneciente al municipio de Centro, Tabasco. Se ubica a las afueras de la ciudad de Villahermosa y colinda con Villa Ocuiltzapotlán. Cuenta con una población actual de 11.848 habitantes, lo que indica su crecimiento casi al doble de su censo anterior en 2010. Su nombre proviene del náhuatl macuiltepeque, que significa \"lugar sobre cinco lomas\" y es una de las siete villas del municipio.\n\nEl asentamiento humano se remonta al siglo XVIII; en 1744 las tierras fueron ocupadas por el español Ignacio Isidro de Ávalos, alférez al servicio de la compañía de Pardos del Partido de la Chontalpa. En 1759 fueron denunciadas a favor del rey Carlos III y, el 30 de enero de 1761, Ávalos recibió una Merced Real que le permitió fundar un rancho ganadero habitado por las familias Ávalos, Evia y Ramón. Hasta finales del siglo XIX Macultepec perteneció al Partido de la Chontalpa, pero por petición de sus habitantes pasó al Partido del Centro, con Villahermosa como cabecera municipal. El 9 de enero de 1864 la población se convirtió en centro de operaciones de las tropas republicanas contra los intervencionistas."
+  },
+  {
+    "slug": "organos",
+    "name": "Órganos",
+    "kind": "ciudad",
+    "icon": "💬",
+    "users": 122,
+    "votes": 208,
+    "activity": "Baja",
+    "parentName": "Perú",
+    "parentSlug": "peru",
+    "provincia": "Departamento de Piura",
+    "regionSlug": "departamento-de-piura",
+    "channels": [
+      "peru",
+      "latinoamerica",
+      "chatzona"
+    ],
+    "related": [
+      "talara",
+      "sullana",
+      "tumbes",
+      "peru",
+      "amistad",
+      "amor"
+    ],
+    "intro": "Los Órganos es un distrito de la provincia de Talara, en el departamento de Piura, y forma parte de los seis distritos que la componen, según datos oficiales.",
+    "aboutTitle": "Los Órganos, distrito histórico de Talara (Piura)",
+    "about": "Los Órganos es un distrito del norte peruano, situado en la provincia de Talara, dentro del departamento de Piura. Administrativamente forma parte de los seis distritos que componen Talara y, en el ámbito eclesiástico, depende de la Vicaría Foránea de Talara de la arquidiócesis de Piura.\n\nEn la época precolombina el territorio que hoy ocupa el pueblo de Los Órganos estuvo bajo la influencia de culturas como los tallanes y los tumpis, que habitaban los actuales departamentos de Piura y Tumbes. El origen de estas poblaciones es aún materia de debate. Posteriormente la zona pasó a formar parte del Imperio Inca, concretamente de la región norte llamada Chinchaysuyo, conquistada en gran parte por Túpac Yupanqui. La zona permaneció despoblada por la falta de recursos hídricos y de tierras cultivables, siendo el asentamiento más cercano el puerto pesquero de Máncora. Según crónicas, en el año 1526 exploradores españoles provenientes de Panamá habrían bordado la costa de la zona."
   }
 ];
