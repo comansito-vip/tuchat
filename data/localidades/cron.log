@@ -7432,3 +7432,36 @@ Groq: HT
 [2026-12-03T02:30:07.556Z] aviso: no hay corpus de demanda, la cola se ordena solo por población
 [2026-12-03T02:30:07.625Z] a rehacer: 0 · lote de hoy: 12
 [2026-12-03T02:30:07.625Z] lote sin resultados: no se escribe nada
+[2026-12-04T01:30:07.824Z] aviso: no hay corpus de demanda, la cola se ordena solo por población
+[2026-12-04T01:30:07.833Z] cola: 1163 · lote de hoy: 50
+[2026-12-04T01:30:09.582Z]   ✗ cabanas-oeste: sin fuente utilizable
+[2026-12-04T01:30:30.378Z]   ✗ tezonapa: sin fuente utilizable
+[2026-12-04T01:30:51.148Z]   ✗ playa-vicente: sin fuente utilizable
+[2026-12-04T01:31:16.839Z]   ✗ charagua-pueblo: sin fuente utilizable
+[2026-12-04T01:31:37.606Z]   ✗ tlalixcoyan: sin fuente utilizable
+[2026-12-04T01:31:58.153Z]   ✗ el-refugio-baja-california: sin fuente utilizable
+[2026-12-04T01:32:18.980Z]   ✗ soteapan: sin fuente utilizable
+[2026-12-04T01:32:39.738Z]   ✗ chignautla: sin fuente utilizable
+[2026-12-04T01:32:59.740Z]   ✗ morovis: sin fuente utilizable
+[2026-12-04T01:33:20.746Z]   ✗ tehuipango: sin fuente utilizable
+[2026-12-04T01:33:41.520Z]   ✗ hueytamalco: sin fuente utilizable
+[2026-12-04T01:34:02.354Z]   ✗ yehualtepec: sin fuente utilizable
+[2026-12-04T01:34:23.132Z]   ✗ san-agustin-loxicha: sin fuente utilizable
+[2026-12-04T01:34:44.003Z]   ✗ omealca: sin fuente utilizable
+[2026-12-04T01:35:04.785Z]   ✗ cazones-de-herrera: sin fuente utilizable
+[2026-12-04T01:35:24.787Z]   ✗ huaytara: sin fuente utilizable
+[2026-12-04T01:35:45.573Z]   ✗ quimixtlan: sin fuente utilizable
+[2026-12-04T01:36:06.417Z]   ✗ tochtepec: sin fuente utilizable
+[2026-12-04T01:36:27.378Z]   ✗ acultzingo: sin fuente utilizable
+[2026-12-04T01:36:47.380Z]   ✗ santa-maria-chilchotla: sin fuente utilizable
+[2026-12-04T01:37:08.135Z]   ✗ vega-de-alatorre: sin fuente utilizable
+[2026-12-04T01:37:28.855Z]   ✗ san-antonio-zomeyucan: sin fuente utilizable
+[2026-12-04T01:37:49.665Z]   ✗ valle-grande-lampa: sin fuente utilizable
+[2026-12-04T01:38:19.433Z]   ✗ san-gregorio-: Todos los proveedores LLM fallaron: Cerebras: HTTP 402 {"message":"Payment required to access this resource. Visit your billing tab.","type":"payment_required_error","param":"quota","code":"payment_required"} Cerebras: HTTP 402 {"message":"Payment required to access this resource. Visit your billing tab.","type":"payment_required_error","param":"quota","code":"payment_required"} Cerebras: HTTP 402 {"message":"Payment required to access this resource. Visit your billing tab.","type":"payment_required_error","param":"quota","code":"payment_required"} Mistral: HTTP 403 {"object":"error","message":"This model is not available in your subscription tier","type":"tier_not_allowed","param":null,"cod
+[2026-12-04T01:38:49.751Z]   ✗ ayapata: Todos los proveedores LLM fallaron: Cerebras: HTTP 402 {"message":"Payment required to access this resource. Visit your billing tab.","type":"payment_required_error","param":"quota","code":"payment_required"} Cerebras: HTTP 402 {"message":"Payment required to access this resource. Visit your billing tab.","type":"payment_required_error","param":"quota","code":"payment_required"} Cerebras: HTTP 402 {"message":"Payment required to access this resource. Visit your billing tab.","type":"payment_required_error","param":"quota","code":"payment_required"} Mistral: HTTP 403 {"object":"error","message":"This model is not available in your subscription tier","type":"tier_not_allowed","param":null,"cod
+[2026-12-04T01:39:20.756Z]   ✗ tectitan: Todos los proveedores LLM fallaron: Cerebras: HTTP 402 {"message":"Payment required to access this resource. Visit your billing tab.","type":"payment_required_error","param":"quota","code":"payment_required"} Cerebras: HTTP 402 {"message":"Payment required to access this resource. Visit your billing tab.","type":"payment_required_error","param":"quota","code":"payment_required"} Cerebras: HTTP 402 {"message":"Payment required to access this resource. Visit your billing tab.","type":"payment_required_error","param":"quota","code":"payment_required"} Mistral: HTTP 403 {"object":"error","message":"This model is not available in your subscription tier","type":"tier_not_allowed","param":null,"cod
+[2026-12-04T01:39:55.842Z]   ✗ palmilla: Todos los proveedores LLM fallaron: Cerebras: HTTP 402 {"message":"Payment required to access this resource. Visit your billing tab.","type":"payment_required_error","param":"quota","code":"payment_required"} Cerebras: HTTP 402 {"message":"Payment required to access this resource. Visit your billing tab.","type":"payment_required_error","param":"quota","code":"payment_required"} Cerebras: HTTP 402 {"message":"Payment required to access this resource. Visit your billing tab.","type":"payment_required_error","param":"quota","code":"payment_required"} Mistral: HTTP 403 {"object":"error","message":"This model is not available in your subscription tier","type":"tier_not_allowed","param":null,"cod
+[2026-12-04T01:40:27.033Z]   ✗ san-pedro-la-laguna: Todos los proveedores LLM fallaron: Cerebras: HTTP 402 {"message":"Payment required to access this resource. Visit your billing tab.","type":"payment_required_error","param":"quota","code":"payment_required"} Cerebras: HTTP 402 {"message":"Payment required to access this resource. Visit your billing tab.","type":"payment_required_error","param":"quota","code":"payment_required"} Cerebras: HTTP 402 {"message":"Payment required to access this resource. Visit your billing tab.","type":"payment_required_error","param":"quota","code":"payment_required"} Mistral: HTTP 403 {"object":"error","message":"This model is not available in your subscription tier","type":"tier_not_allowed","param":null,"cod
+[2026-12-04T01:40:57.378Z]   ✗ sondorillo: Todos los proveedores LLM fallaron: Cerebras: HTTP 402 {"message":"Payment required to access this resource. Visit your billing tab.","type":"payment_required_error","param":"quota","code":"payment_required"} Cerebras: HTTP 402 {"message":"Payment required to access this resource. Visit your billing tab.","type":"payment_required_error","param":"quota","code":"payment_required"} Cerebras: HTTP 402 {"message":"Payment required to access this resource. Visit your billing tab.","type":"payment_required_error","param":"quota","code":"payment_required"} Mistral: HTTP 403 {"object":"error","message":"This model is not available in your subscription tier","type":"tier_not_allowed","param":null,"cod
+[2026-12-04T01:40:57.378Z] sin cuota en ningún proveedor: se cierra el lote y se guarda lo hecho
+[2026-12-04T01:40:57.378Z] lote sin resultados: no se escribe nada
