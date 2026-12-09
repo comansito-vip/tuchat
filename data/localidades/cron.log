@@ -7612,3 +7612,36 @@ Groq: HT
 [2026-12-08T02:30:08.333Z] aviso: no hay corpus de demanda, la cola se ordena solo por población
 [2026-12-08T02:30:08.383Z] a rehacer: 0 · lote de hoy: 12
 [2026-12-08T02:30:08.384Z] lote sin resultados: no se escribe nada
+[2026-12-09T01:30:07.688Z] aviso: no hay corpus de demanda, la cola se ordena solo por población
+[2026-12-09T01:30:07.695Z] cola: 1163 · lote de hoy: 50
+[2026-12-09T01:30:09.281Z]   ✗ cabanas-oeste: sin fuente utilizable
+[2026-12-09T01:30:29.894Z]   ✗ tezonapa: sin fuente utilizable
+[2026-12-09T01:30:50.508Z]   ✗ playa-vicente: sin fuente utilizable
+[2026-12-09T01:31:16.361Z]   ✗ charagua-pueblo: sin fuente utilizable
+[2026-12-09T01:31:37.069Z]   ✗ tlalixcoyan: sin fuente utilizable
+[2026-12-09T01:31:57.949Z]   ✗ el-refugio-baja-california: sin fuente utilizable
+[2026-12-09T01:32:18.696Z]   ✗ soteapan: sin fuente utilizable
+[2026-12-09T01:32:39.594Z]   ✗ chignautla: sin fuente utilizable
+[2026-12-09T01:32:59.596Z]   ✗ morovis: sin fuente utilizable
+[2026-12-09T01:33:20.538Z]   ✗ tehuipango: sin fuente utilizable
+[2026-12-09T01:33:41.256Z]   ✗ hueytamalco: sin fuente utilizable
+[2026-12-09T01:34:01.961Z]   ✗ yehualtepec: sin fuente utilizable
+[2026-12-09T01:34:22.640Z]   ✗ san-agustin-loxicha: sin fuente utilizable
+[2026-12-09T01:34:43.511Z]   ✗ omealca: sin fuente utilizable
+[2026-12-09T01:35:04.212Z]   ✗ cazones-de-herrera: sin fuente utilizable
+[2026-12-09T01:35:24.214Z]   ✗ huaytara: sin fuente utilizable
+[2026-12-09T01:35:44.943Z]   ✗ quimixtlan: sin fuente utilizable
+[2026-12-09T01:36:05.636Z]   ✗ tochtepec: sin fuente utilizable
+[2026-12-09T01:36:26.491Z]   ✗ acultzingo: sin fuente utilizable
+[2026-12-09T01:36:46.492Z]   ✗ santa-maria-chilchotla: sin fuente utilizable
+[2026-12-09T01:37:07.210Z]   ✗ vega-de-alatorre: sin fuente utilizable
+[2026-12-09T01:37:27.775Z]   ✗ san-antonio-zomeyucan: sin fuente utilizable
+[2026-12-09T01:37:48.263Z]   ✗ valle-grande-lampa: sin fuente utilizable
+[2026-12-09T01:38:18.668Z]   ✗ san-gregorio-: Todos los proveedores LLM fallaron: Cerebras: HTTP 402 {"message":"Payment required to access this resource. Visit your billing tab.","type":"payment_required_error","param":"quota","code":"payment_required"} Cerebras: HTTP 402 {"message":"Payment required to access this resource. Visit your billing tab.","type":"payment_required_error","param":"quota","code":"payment_required"} Cerebras: HTTP 402 {"message":"Payment required to access this resource. Visit your billing tab.","type":"payment_required_error","param":"quota","code":"payment_required"} Mistral: HTTP 403 {"object":"error","message":"This model is not available in your subscription tier","type":"tier_not_allowed","param":null,"cod
+[2026-12-09T01:38:49.538Z]   ✗ ayapata: Todos los proveedores LLM fallaron: Cerebras: HTTP 402 {"message":"Payment required to access this resource. Visit your billing tab.","type":"payment_required_error","param":"quota","code":"payment_required"} Cerebras: HTTP 402 {"message":"Payment required to access this resource. Visit your billing tab.","type":"payment_required_error","param":"quota","code":"payment_required"} Cerebras: HTTP 402 {"message":"Payment required to access this resource. Visit your billing tab.","type":"payment_required_error","param":"quota","code":"payment_required"} Mistral: HTTP 403 {"object":"error","message":"This model is not available in your subscription tier","type":"tier_not_allowed","param":null,"cod
+[2026-12-09T01:39:19.433Z]   ✗ tectitan: Todos los proveedores LLM fallaron: Cerebras: HTTP 402 {"message":"Payment required to access this resource. Visit your billing tab.","type":"payment_required_error","param":"quota","code":"payment_required"} Cerebras: HTTP 402 {"message":"Payment required to access this resource. Visit your billing tab.","type":"payment_required_error","param":"quota","code":"payment_required"} Cerebras: HTTP 402 {"message":"Payment required to access this resource. Visit your billing tab.","type":"payment_required_error","param":"quota","code":"payment_required"} Mistral: HTTP 403 {"object":"error","message":"This model is not available in your subscription tier","type":"tier_not_allowed","param":null,"cod
+[2026-12-09T01:39:53.896Z]   ✗ palmilla: Todos los proveedores LLM fallaron: Cerebras: HTTP 402 {"message":"Payment required to access this resource. Visit your billing tab.","type":"payment_required_error","param":"quota","code":"payment_required"} Cerebras: HTTP 402 {"message":"Payment required to access this resource. Visit your billing tab.","type":"payment_required_error","param":"quota","code":"payment_required"} Cerebras: HTTP 402 {"message":"Payment required to access this resource. Visit your billing tab.","type":"payment_required_error","param":"quota","code":"payment_required"} Mistral: HTTP 403 {"object":"error","message":"This model is not available in your subscription tier","type":"tier_not_allowed","param":null,"cod
+[2026-12-09T01:40:24.483Z]   ✗ san-pedro-la-laguna: Todos los proveedores LLM fallaron: Cerebras: HTTP 402 {"message":"Payment required to access this resource. Visit your billing tab.","type":"payment_required_error","param":"quota","code":"payment_required"} Cerebras: HTTP 402 {"message":"Payment required to access this resource. Visit your billing tab.","type":"payment_required_error","param":"quota","code":"payment_required"} Cerebras: HTTP 402 {"message":"Payment required to access this resource. Visit your billing tab.","type":"payment_required_error","param":"quota","code":"payment_required"} Mistral: HTTP 403 {"object":"error","message":"This model is not available in your subscription tier","type":"tier_not_allowed","param":null,"cod
+[2026-12-09T01:40:47.578Z]   ✗ sondorillo: Todos los proveedores LLM fallaron: Groq: HTTP 429 {"error":{"message":"Rate limit reached for model `openai/gpt-oss-120b` in organization `org_01kxc12gfkfxdbk6shdzns55xh` service tier `on_demand` on tokens per Groq: HTTP 429 {"error":{"message":"Rate limit reached for model `openai/gpt-oss-120b` in organization `org_01ks5ewm51e2pvv8de4me5yk7h` service tier `on_demand` on tokens per Groq: HTTP 429 {"error":{"message":"Rate limit reached for model `openai/gpt-oss-120b` in organization `org_01kvxp7gcmfz4t1t1zq8a7z8dy` service tier `on_demand` on tokens per Groq: HTTP 429 {"error":{"message":"Rate limit reached for model `openai/gpt-oss-120b` in organization `org_01m080d1pqeh2tmw49hj6h5pwg` ser
+[2026-12-09T01:40:47.578Z] sin cuota en ningún proveedor: se cierra el lote y se guarda lo hecho
+[2026-12-09T01:40:47.579Z] lote sin resultados: no se escribe nada
