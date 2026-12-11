@@ -7717,3 +7717,6 @@ Groq: HT
 [2026-12-11T01:40:45.265Z]   ✗ sondorillo: Todos los proveedores LLM fallaron: Groq: HTTP 429 {"error":{"message":"Rate limit reached for model `openai/gpt-oss-120b` in organization `org_01kxc12gfkfxdbk6shdzns55xh` service tier `on_demand` on tokens per Groq: HTTP 429 {"error":{"message":"Rate limit reached for model `openai/gpt-oss-120b` in organization `org_01ks5ewm51e2pvv8de4me5yk7h` service tier `on_demand` on tokens per Groq: HTTP 429 {"error":{"message":"Rate limit reached for model `openai/gpt-oss-120b` in organization `org_01kvxp7gcmfz4t1t1zq8a7z8dy` service tier `on_demand` on tokens per Groq: HTTP 429 {"error":{"message":"Rate limit reached for model `openai/gpt-oss-120b` in organization `org_01m080d1pqeh2tmw49hj6h5pwg` ser
 [2026-12-11T01:40:45.265Z] sin cuota en ningún proveedor: se cierra el lote y se guarda lo hecho
 [2026-12-11T01:40:45.265Z] lote sin resultados: no se escribe nada
+[2026-12-11T02:30:07.346Z] aviso: no hay corpus de demanda, la cola se ordena solo por población
+[2026-12-11T02:30:07.402Z] a rehacer: 0 · lote de hoy: 12
+[2026-12-11T02:30:07.402Z] lote sin resultados: no se escribe nada
