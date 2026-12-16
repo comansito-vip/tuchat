@@ -7831,3 +7831,6 @@ Groq: HT
 [2026-12-15T02:30:08.473Z] aviso: no hay corpus de demanda, la cola se ordena solo por población
 [2026-12-15T02:30:08.520Z] a rehacer: 0 · lote de hoy: 12
 [2026-12-15T02:30:08.520Z] lote sin resultados: no se escribe nada
+[2026-12-16T02:30:08.390Z] aviso: no hay corpus de demanda, la cola se ordena solo por población
+[2026-12-16T02:30:08.441Z] a rehacer: 0 · lote de hoy: 12
+[2026-12-16T02:30:08.442Z] lote sin resultados: no se escribe nada
